@@ -1,0 +1,13 @@
+configuration {
+    display-drun: "Apps:";
+    drun-display-format: "{icon} {name}";
+    font: "iosevka Nerd Font Regular 10";
+    modi: "drun,run";
+    show-icons: true;
+    icon-theme: "candy-icons";
+    terminal: "kitty";
+}
+
+/* to change the theme put it on ~/.local/share/rofi/themes/theme.rasi OR on ~/.config/rofi/theme.rasi */
+//@theme "~/.local/share/rofi/themes/tokyonight_big1.rasi"
+@theme "~/.config/rofi/theme.rasi"
